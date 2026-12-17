@@ -775,8 +775,10 @@ document.addEventListener('submit', e => {
 });
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; });
 addEventListener('appinstalled', () => { installEvt = null; LS.set('hm-inst', 'later'); renderInstall(); toast('홈 화면에 추가했어요'); });
+const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+if (isIOS) for (const p of $$('.instHelp')) p.textContent = '사파리 아래쪽 공유 버튼(네모에 위쪽 화살표)을 누르고 ‘홈 화면에 추가’를 골라 주세요. 홈 화면에 생긴 앱을 처음 열면 가족 코드를 한 번 더 넣어야 해요.';
 async function install() {
-  if (installEvt) { installEvt.prompt(); try { await installEvt.userChoice; } catch (e) {} installEvt = null; renderInstall(); }
+  if (installEvt && !isIOS) { installEvt.prompt(); try { await installEvt.userChoice; } catch (e) {} installEvt = null; renderInstall(); }
   else for (const p of $$('.instHelp')) p.hidden = false;
 }
 addEventListener('online', sync); addEventListener('offline', sync);
