@@ -1,6 +1,6 @@
 // 앱 화면을 폰에 저장해 두는 파일 (인터넷이 약해도 앱이 열리게)
 // 파일을 고쳐서 다시 올릴 때는 아래 숫자를 하나 올려 주세요.
-const CACHE = 'hamster-v1';
+const CACHE = 'hamster-v2';
 const SHELL = ['./', './index.html', './config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
