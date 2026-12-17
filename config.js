@@ -4,10 +4,10 @@
 // 이 값이 비어 있으면 '체험 모드'로 열려요 (기록이 그 폰에만 저장됨).
 // 가족 코드는 절대 여기에 넣지 마세요. 이 파일은 GitHub에 공개돼요.
 window.FIREBASE_CONFIG = {
-  apiKey: "여기에_붙여넣기",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyApu5SuvKXPlDa_ItKp1qXDmCqQe_y4Jvg",
+  authDomain: "hamster-6ac75.firebaseapp.com",
+  projectId: "hamster-6ac75",
+  storageBucket: "hamster-6ac75.firebasestorage.app",
+  messagingSenderId: "1025711913706",
+  appId: "1:1025711913706:web:1b22982588687498e8b593"
 };
